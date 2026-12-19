@@ -1,15 +1,60 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <title>Trang web đầu tiên</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DiMarket — Sàn Sản Phẩm & Dịch Vụ Số Tức Thì</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+              900: '#0f172a',
+            },
+          },
+        },
+      },
+    };
+  </script>
   <style>
-    body { font-family: sans-serif; text-align: center; padding: 50px; background: #f4f4f9; }
-    h1 { color: #333; }
+    /* Ẩn thanh cuộn cho thanh danh mục trên mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* Hiệu ứng mở rộng FAQ mượt mà */
+    .faq-content {
+      transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
   </style>
 </head>
-<body>
-  <h1>Xin chào! Đây là trang web của tôi</h1>
-  <p>Được tạo miễn phí bằng GitHub và Vercel.</p>
-</body>
-</html>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-700">
+
+  <!-- ==================== HEADER CỐ ĐỊNH (STICKY) ==================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-4">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-cyan-500 flex items-center justify-center text-white font-extrabold text-lg shadow-md shadow-brand-500/20">
+            D
+          </div>
+          <div class="leading-tight">
+            <span class="font-extrabold text-lg tracking-tight text-slate-900">Di<span class="text-brand-600">Market
